@@ -1,2 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Sekrety
 notes/
 .env
+
+# IDE / system
+.vscode/
+.idea/
+.DS_store
+Thumbs.db
+
+# Dane Dockera (gdyby ktoś użył bind mounta zamiast wolumenu)
+pgdata/
