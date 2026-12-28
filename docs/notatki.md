@@ -13,10 +13,7 @@
 
 ## Krok 0 - Środowisko
 **Co zrobiłem:**
-- repo, struktura katalogów
-
-**Do zrobienia:**
-- venv, PostgreSQL 17 w Dockerze, FastAPI + `/health`
+- repo, struktura katalogów, venv, PostgreSQL 17 w Dockerze, FastAPI + `health`
 
 **Decyzje i dlaczego:**
 - PostgreSQL w Dockerze: identyczne środowisko u każdego, łatwy reset bazy (`docker compose down -v`)
@@ -32,5 +29,6 @@
 ## Krok 1 - Model bazy danych
 **Co zrobiłem:**
 **Do zrobienia:**
+- modele SQLAlchemy dla tabel, alembic i pierwsza migracja
 **Decyzje i dlaczego:**
 **Problemy:**
